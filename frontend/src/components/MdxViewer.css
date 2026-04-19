@@ -1,0 +1,8 @@
+.mdx-viewer {
+  min-height: 130px;
+  resize: vertical;
+  font-family: "Consolas", "Cascadia Code", monospace;
+  font-size: 0.82rem;
+  line-height: 1.45;
+  background: linear-gradient(180deg, #fbfdff 0%, #f2f7fc 100%);
+}

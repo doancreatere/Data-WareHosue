@@ -1,0 +1,48 @@
+.section-card {
+  border: 1px solid #e2ebf5;
+  background: #ffffff;
+  border-radius: 14px;
+  box-shadow: 0 8px 22px rgba(77, 105, 145, 0.06);
+  padding: 14px;
+}
+
+.section-card--compact {
+  padding-bottom: 10px;
+}
+
+.section-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.section-card__header h2 {
+  margin: 0;
+  font-size: 0.92rem;
+  color: #486488;
+  font-weight: 700;
+}
+
+.section-card__actions {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.section-card__toggle {
+  border: 1px solid #d7e3f0;
+  background: #ffffff;
+  color: #496483;
+  border-radius: 999px;
+  padding: 6px 12px;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.section-card__toggle:hover {
+  background: #f6faff;
+}
